@@ -14,7 +14,8 @@ export default defineConfig({
   vite: {
     plugins: [tailwindcss()]
   },
-  site: 'https://vultures-guide.github.io',
+  site: 'https://vultures-code.github.io',
+  base: '/vultures-guide',
   markdown: {
     processor: unified({
       remarkPlugins: [remarkMath],
